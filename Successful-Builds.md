@@ -1,7 +1,6 @@
 ### 2018/03/25
 - Commit: https://github.com/kyungminlee/PiTensor/commit/e7c15331d3ec13a553df94cbb91b6fdd91c5eabe
-- Environment: Windows 10, MinGW64, Anaconda Python 3.6.4
-
+- Environment: Windows 10, MSYS2 + MinGW64, Anaconda Python 3.6.4
 ```
 kyungminlee@tyr MINGW64 ~/code/PiTensor/build
 $ cmake .. -G"MSYS Makefiles" -DPYBIND11_LTO_CXX_FLAGS=""
